@@ -1,0 +1,188 @@
+<!-- contacts.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Iyunga Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="home.html" class="logo">
+                <img src="images/logo.jpeg" alt="Iyunga Secondary School Logo">
+                <div>
+                    <span>Iyunga</span>
+                    <small>Secondary School</small>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <nav class="navbar" id="navbar">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academic.html">Academics</a>
+                <a href="contacts.html" class="active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div>
+            <p>GET IN TOUCH</p>
+            <h1>Contact Iyunga Secondary School</h1>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="section reveal">
+        <div class="container">
+            <div class="section-title">
+                <p>CONTACT INFORMATION</p>
+                <h2>We Are Here to Help</h2>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Our Location</h3>
+                    <p>Iyunga, Tanzania</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>+255 000 000 000</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>info@iyungasecondary.ac.tz</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Office Hours</h3>
+                    <p>Monday - Friday</p>
+                    <p>8:00 AM - 4:00 PM</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section grey-section reveal">
+        <div class="container contact-form-area">
+
+            <div class="contact-message">
+                <div class="section-title left-title">
+                    <p>MESSAGE US</p>
+                    <h2>Send Us a Message</h2>
+                </div>
+
+                <p>
+                    If you have a question, suggestion or need more
+                    information about the school, use the form to send
+                    us a message.
+                </p>
+
+                <div class="contact-note">
+                    <strong>Important:</strong>
+                    <span>
+                        Please provide correct contact information when
+                        submitting your message.
+                    </span>
+                </div>
+            </div>
+
+            <form id="contactForm" class="contact-form">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Enter message subject">
+                    <small class="error" id="subjectError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="6" placeholder="Write your message here"></textarea>
+                    <small class="error" id="messageError"></small>
+                </div>
+
+                <button type="submit" class="btn primary-btn form-button">
+                    Send Message
+                </button>
+
+                <p id="formSuccess" class="success-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <section class="section reveal">
+        <div class="container">
+            <div class="map-box">
+                <div class="map-content">
+                    <span>📍</span>
+                    <h2>Iyunga Secondary School</h2>
+                    <p>Iyunga, Tanzania</p>
+                    <a href="https://www.google.com/maps" target="_blank" class="btn primary-btn">
+                        Open Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Iyunga Secondary School</h3>
+                <p>Knowledge, Discipline and Excellence.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="academic.html">Academics</a>
+                <a href="contacts.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>📍 Tanzania</p>
+                <p>📞 +255 000 000 000</p>
+                <p>✉ info@iyungasecondary.ac.tz</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; <span id="year"></span> Iyunga Secondary School. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="topButton" class="top-button">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
